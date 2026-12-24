@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ABCD</string>
+    <string name="accessibility_service_description">ABCD screen ko padhta hai taaki apps ke upar green/red boxes dikha sake. Koi screenshot nahi liya jaata.</string>
+</resources>
